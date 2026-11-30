@@ -1,0 +1,31 @@
+{
+  "trainSentences": 2200,
+  "uniqueTemplatesInTrain": 152,
+  "heldOut": {
+    "splitName": "test.jsonl",
+    "totalSentences": 300,
+    "uniqueTemplates": 53,
+    "templateOverlapWithTrainCount": 0,
+    "templateOverlapWithTrainPct": 0.0,
+    "exactDuplicatesWithTrain": 0,
+    "nearDuplicatesWithTrain": 0
+  },
+  "testHard": {
+    "splitName": "test_hard.jsonl",
+    "totalSentences": 110,
+    "uniqueTemplates": 60,
+    "templateOverlapWithTrainCount": 0,
+    "templateOverlapWithTrainPct": 0.0,
+    "exactDuplicatesWithTrain": 0,
+    "nearDuplicatesWithTrain": 0
+  },
+  "testReal": {
+    "splitName": "test_real.jsonl",
+    "totalSentences": 65,
+    "uniqueTemplates": 63,
+    "templateOverlapWithTrainCount": 0,
+    "templateOverlapWithTrainPct": 0.0,
+    "exactDuplicatesWithTrain": 0,
+    "nearDuplicatesWithTrain": 0
+  }
+}

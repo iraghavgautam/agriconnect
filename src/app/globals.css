@@ -1,0 +1,154 @@
+@import "tailwindcss";
+
+:root {
+  /* AgriConnect Premium Token System */
+  --soil-charcoal: #1C1A16;
+  --parchment: #F6F1E7;
+  --harvest-gold: #C9962C;
+  --field-green: #34432B;
+  --clay: #8B5E3C;
+  --stone-grey: #6B6459;
+
+  /* Standard backgrounds default */
+  --background: var(--parchment);
+  --foreground: var(--soil-charcoal);
+}
+
+@theme {
+  /* Map CSS variables to Tailwind classes */
+  --color-soil-charcoal: var(--soil-charcoal);
+  --color-parchment: var(--parchment);
+  --color-harvest-gold: var(--harvest-gold);
+  --color-field-green: var(--field-green);
+  --color-clay: var(--clay);
+  --color-stone-grey: var(--stone-grey);
+
+  --font-serif: var(--font-serif), ui-serif, Georgia, Cambria, serif;
+  --font-sans: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  background-color: #F7F3EB;
+  background-image: 
+    radial-gradient(at 15% 15%, rgba(201, 150, 44, 0.10) 0px, transparent 45%),
+    radial-gradient(at 85% 12%, rgba(52, 67, 43, 0.09) 0px, transparent 40%),
+    radial-gradient(at 50% 55%, rgba(139, 94, 60, 0.06) 0px, transparent 50%),
+    radial-gradient(at 15% 85%, rgba(52, 67, 43, 0.07) 0px, transparent 45%),
+    radial-gradient(at 85% 85%, rgba(201, 150, 44, 0.09) 0px, transparent 45%),
+    radial-gradient(circle at 1px 1px, rgba(107, 100, 89, 0.09) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 100% 100%, 28px 28px;
+  background-attachment: fixed;
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 30s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation: none;
+    width: auto;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+/* Premium Squarespace-style styling enhancements */
+
+.hover-zoom-img {
+  transition: transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hover-zoom-container:hover .hover-zoom-img {
+  transform: scale(1.06);
+}
+
+.premium-card {
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.premium-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(201, 150, 44, 0.4);
+  box-shadow: 0 12px 30px -10px rgba(28, 26, 22, 0.08);
+}
+
+/* Glassmorphism card for dark bg */
+.glass-panel {
+  background: rgba(28, 26, 22, 0.65);
+  backdrop-filter: blur(12px);
+  border: 1px border rgba(107, 100, 89, 0.2);
+}
+
+/* Minimal subtle dot grid overlay */
+.dot-grid {
+  background-size: 24px 24px;
+  background-image: radial-gradient(circle, rgba(107, 100, 89, 0.07) 1px, transparent 1px);
+}
+
+.dot-grid-dark {
+  background-size: 24px 24px;
+  background-image: radial-gradient(circle, rgba(246, 241, 231, 0.04) 1px, transparent 1px);
+}
+
+/* Organic ambient canvas utility */
+.bg-organic-canvas {
+  background-color: #F7F3EB;
+  background-image: 
+    radial-gradient(at 15% 15%, rgba(201, 150, 44, 0.12) 0px, transparent 45%),
+    radial-gradient(at 85% 12%, rgba(52, 67, 43, 0.10) 0px, transparent 40%),
+    radial-gradient(at 50% 55%, rgba(139, 94, 60, 0.07) 0px, transparent 50%),
+    radial-gradient(at 15% 85%, rgba(52, 67, 43, 0.08) 0px, transparent 45%),
+    radial-gradient(at 85% 85%, rgba(201, 150, 44, 0.10) 0px, transparent 45%),
+    radial-gradient(circle at 1px 1px, rgba(107, 100, 89, 0.10) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 100% 100%, 28px 28px;
+  background-attachment: fixed;
+}
+
+/* Glassmorphic cards for light background */
+.glass-card {
+  background: rgba(255, 255, 255, 0.90);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(107, 100, 89, 0.18);
+  box-shadow: 0 4px 20px -2px rgba(28, 26, 22, 0.05), 0 2px 6px -1px rgba(28, 26, 22, 0.03);
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-card:hover {
+  border-color: rgba(201, 150, 44, 0.45);
+  box-shadow: 0 16px 36px -6px rgba(28, 26, 22, 0.12), 0 4px 12px -2px rgba(201, 150, 44, 0.1);
+  transform: translateY(-3px);
+}
+
+/* Glassmorphism for dark cards */
+.glass-card-dark {
+  background: linear-gradient(135deg, rgba(28, 26, 22, 0.95), rgba(40, 36, 30, 0.92));
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(201, 150, 44, 0.25);
+  box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.25);
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-card-dark:hover {
+  border-color: rgba(201, 150, 44, 0.5);
+  box-shadow: 0 16px 36px -5px rgba(0, 0, 0, 0.35), 0 0 20px -2px rgba(201, 150, 44, 0.15);
+  transform: translateY(-2px);
+}
+

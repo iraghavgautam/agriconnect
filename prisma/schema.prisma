@@ -1,0 +1,74 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model User {
+  id        String   @id @default(uuid())
+  role      String   // FARMER | BUYER
+  name      String
+  phone     String   @unique
+  district  String
+  state     String
+  verified  Boolean  @default(false)
+  createdAt DateTime @default(now())
+  
+  // Relations
+  listings  Listing[]
+  inquiries Inquiry[]
+}
+
+model Listing {
+  id                   String   @id @default(uuid())
+  farmerId             String
+  cropName             String
+  quantity             Float
+  unit                 String   // kg, quintal, ton
+  askingPricePerUnit   Float
+  qualityGrade         String   // A, B, C
+  qualityConfidence    Float    // confidence percentage e.g. 95.5
+  marketPriceLow       Float
+  marketPriceHigh      Float
+  status               String   // ACTIVE | PENDING | SOLD
+  imageUrls            String   // Comma-separated or JSON string of image URLs
+  createdAt            DateTime @default(now())
+  
+  // Relations
+  farmer               User     @relation(fields: [farmerId], references: [id], onDelete: Cascade)
+  inquiries            Inquiry[]
+
+  @@index([farmerId, status])
+  @@index([cropName, qualityGrade])
+}
+
+model Inquiry {
+  id        String   @id @default(uuid())
+  listingId String
+  buyerId   String
+  message   String
+  status    String   // PENDING | CONTACTED | COMPLETED
+  createdAt DateTime @default(now())
+  
+  // Relations
+  listing   Listing  @relation(fields: [listingId], references: [id], onDelete: Cascade)
+  buyer     User     @relation(fields: [buyerId], references: [id], onDelete: Cascade)
+
+  @@index([listingId, buyerId])
+}
+
+model PriceHistory {
+  id                 String   @id @default(uuid())
+  cropName           String
+  district           String
+  date               String   // YYYY-MM-DD
+  avgPricePerUnit    Float
+
+  @@index([cropName, district, date])
+}

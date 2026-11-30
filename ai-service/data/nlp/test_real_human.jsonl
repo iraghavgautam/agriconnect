@@ -1,0 +1,15 @@
+{"text": "bhai 500 kg tamatar 30 rs", "tokens": ["bhai", "500", "kg", "tamatar", "30", "rs"], "labels": ["O", "B-QUANTITY", "B-UNIT", "B-CROP", "B-PRICE", "O"]}
+{"text": "mere paas 12 quintal gehu hai 2400 rupaye quintal", "tokens": ["mere", "paas", "12", "quintal", "gehu", "hai", "2400", "rupaye", "quintal"], "labels": ["O", "O", "B-QUANTITY", "B-UNIT", "B-CROP", "O", "B-PRICE", "O", "O"]}
+{"text": "aaj subah 800 kilo pyaaz nikala 26 rupees", "tokens": ["aaj", "subah", "800", "kilo", "pyaaz", "nikala", "26", "rupees"], "labels": ["O", "O", "B-QUANTITY", "B-UNIT", "B-CROP", "O", "B-PRICE", "O"]}
+{"text": "sir 20 bori aaloo bechna hai 18 rs kilo", "tokens": ["sir", "20", "bori", "aaloo", "bechna", "hai", "18", "rs", "kilo"], "labels": ["O", "B-QUANTITY", "B-UNIT", "B-CROP", "O", "O", "B-PRICE", "O", "O"]}
+{"text": "hello 3 ton Basmati Rice ready hai 45 per kg", "tokens": ["hello", "3", "ton", "Basmati", "Rice", "ready", "hai", "45", "per", "kg"], "labels": ["O", "B-QUANTITY", "B-UNIT", "B-CROP", "I-CROP", "O", "O", "B-PRICE", "O", "O"]}
+{"text": "khet mein 250 kg Green Chilli hai 55 rupaye", "tokens": ["khet", "mein", "250", "kg", "Green", "Chilli", "hai", "55", "rupaye"], "labels": ["O", "O", "B-QUANTITY", "B-UNIT", "B-CROP", "I-CROP", "O", "B-PRICE", "O"]}
+{"text": "bhaiya paanch quintal chawal chahiye toh 44 rs", "tokens": ["bhaiya", "paanch", "quintal", "chawal", "chahiye", "toh", "44", "rs"], "labels": ["O", "B-QUANTITY", "B-UNIT", "B-CROP", "O", "O", "B-PRICE", "O"]}
+{"text": "600 bags Potatoes cold storage se 19 rupees", "tokens": ["600", "bags", "Potatoes", "cold", "storage", "se", "19", "rupees"], "labels": ["B-QUANTITY", "B-UNIT", "B-CROP", "O", "O", "O", "B-PRICE", "O"]}
+{"text": "arre 150 kilo lehsun 90 rs mein de dunga", "tokens": ["arre", "150", "kilo", "lehsun", "90", "rs", "mein", "de", "dunga"], "labels": ["O", "B-QUANTITY", "B-UNIT", "B-CROP", "B-PRICE", "O", "O", "O", "O"]}
+{"text": "10 tons Desi Wheat available at 2350 per quintal", "tokens": ["10", "tons", "Desi", "Wheat", "available", "at", "2350", "per", "quintal"], "labels": ["B-QUANTITY", "B-UNIT", "B-CROP", "I-CROP", "O", "O", "B-PRICE", "O", "O"]}
+{"text": "humne 400 kg Red Onions pack kiya hai 25 rupaye", "tokens": ["humne", "400", "kg", "Red", "Onions", "pack", "kiya", "hai", "25", "rupaye"], "labels": ["O", "B-QUANTITY", "B-UNIT", "B-CROP", "I-CROP", "O", "O", "O", "B-PRICE", "O"]}
+{"text": "das bori sarson 54 rs kilo rate", "tokens": ["das", "bori", "sarson", "54", "rs", "kilo", "rate"], "labels": ["B-QUANTITY", "B-UNIT", "B-CROP", "B-PRICE", "O", "O", "O"]}
+{"text": "uh 750 kgs Tomatoes nashik se 32 rupees", "tokens": ["uh", "750", "kgs", "Tomatoes", "nashik", "se", "32", "rupees"], "labels": ["O", "B-QUANTITY", "B-UNIT", "B-CROP", "O", "O", "B-PRICE", "O"]}
+{"text": "120 kilo adrak taaza maal 75 rs", "tokens": ["120", "kilo", "adrak", "taaza", "maal", "75", "rs"], "labels": ["B-QUANTITY", "B-UNIT", "B-CROP", "O", "O", "B-PRICE", "O"]}
+{"text": "35 quintals Soybean 4600 rupaye quintal", "tokens": ["35", "quintals", "Soybean", "4600", "rupaye", "quintal"], "labels": ["B-QUANTITY", "B-UNIT", "B-CROP", "B-PRICE", "O", "O"]}

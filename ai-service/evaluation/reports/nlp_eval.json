@@ -1,0 +1,287 @@
+{
+  "modelProvenance": {
+    "modelPath": "C:\\Users\\gauta\\OneDrive\\Desktop\\report\\college projects\\aipd\\ai-service\\app\\models\\nlp_ner_model.joblib",
+    "lastModifiedTimestamp": "2026-11-30T00:28:51.566331",
+    "sha256": "59d587c40ee1b357b31935a0d0ab688d5b6f39e10735b68e8f4cfec2ec380a85",
+    "trainingSetSize": 2200,
+    "trainingTokens": 22276,
+    "trainingStartTime": "2026-11-30T00:28:47.623471",
+    "trainingEndTime": "2026-11-30T00:28:51.371425"
+  },
+  "testSentences": 300,
+  "testTokens": 3122,
+  "tokenWeightedF1": 0.9747,
+  "entityExactMatchF1": 0.9649,
+  "avgConfidence": 94.86,
+  "tokenReport": {
+    "B-CROP": {
+      "precision": 0.783289817232376,
+      "recall": 1.0,
+      "f1-score": 0.8784773060029283,
+      "support": 300.0
+    },
+    "B-PRICE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 240.0
+    },
+    "B-QUANTITY": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 300.0
+    },
+    "B-UNIT": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 300.0
+    },
+    "I-CROP": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 64.0
+    },
+    "I-PRICE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 7.0
+    },
+    "I-QUANTITY": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 36.0
+    },
+    "O": {
+      "precision": 1.0,
+      "recall": 0.9557333333333333,
+      "f1-score": 0.9773656940278157,
+      "support": 1875.0
+    },
+    "accuracy": 0.9734144778987829,
+    "macro avg": {
+      "precision": 0.972911227154047,
+      "recall": 0.9944666666666666,
+      "f1-score": 0.9819803750038429,
+      "support": 3122.0
+    },
+    "weighted avg": {
+      "precision": 0.9791758312523103,
+      "recall": 0.9734144778987829,
+      "f1-score": 0.9747289776114776,
+      "support": 3122.0
+    }
+  },
+  "entityReport": {
+    "CROP": {
+      "precision": 0.783289817232376,
+      "recall": 1.0,
+      "f1-score": 0.8784773060029283,
+      "support": 300
+    },
+    "PRICE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 240
+    },
+    "QUANTITY": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 300
+    },
+    "UNIT": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 300
+    },
+    "micro avg": {
+      "precision": 0.9321340964840557,
+      "recall": 1.0,
+      "f1-score": 0.9648751586965721,
+      "support": 1140
+    },
+    "macro avg": {
+      "precision": 0.945822454308094,
+      "recall": 1.0,
+      "f1-score": 0.969619326500732,
+      "support": 1140
+    },
+    "weighted avg": {
+      "precision": 0.9429710045348357,
+      "recall": 1.0,
+      "f1-score": 0.9680203436849811,
+      "support": 1140
+    }
+  },
+  "hardTestSet": {
+    "sentences": 110,
+    "tokens": 863,
+    "tokenWeightedF1": 0.9668,
+    "entityExactMatchF1": 0.9667,
+    "avgConfidence": 96.02,
+    "entityReport": {
+      "CROP": {
+        "precision": 0.9016393442622951,
+        "recall": 1.0,
+        "f1-score": 0.9482758620689655,
+        "support": 110
+      },
+      "PRICE": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 91
+      },
+      "QUANTITY": {
+        "precision": 0.8661417322834646,
+        "recall": 1.0,
+        "f1-score": 0.9282700421940928,
+        "support": 110
+      },
+      "UNIT": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 110
+      },
+      "micro avg": {
+        "precision": 0.9355555555555556,
+        "recall": 1.0,
+        "f1-score": 0.9667049368541906,
+        "support": 421
+      },
+      "macro avg": {
+        "precision": 0.9419452691364398,
+        "recall": 1.0,
+        "f1-score": 0.9691364760657646,
+        "support": 421
+      },
+      "weighted avg": {
+        "precision": 0.9393252219003173,
+        "recall": 1.0,
+        "f1-score": 0.9677435854369036,
+        "support": 421
+      }
+    }
+  },
+  "realAiWrittenTestSet": {
+    "sentences": 65,
+    "tokens": 589,
+    "tokenWeightedF1": 0.9443,
+    "entityExactMatchF1": 0.9234,
+    "avgConfidence": 92.85,
+    "entityReport": {
+      "CROP": {
+        "precision": 0.875,
+        "recall": 0.7538461538461538,
+        "f1-score": 0.8099173553719008,
+        "support": 65
+      },
+      "PRICE": {
+        "precision": 0.9516129032258065,
+        "recall": 0.9833333333333333,
+        "f1-score": 0.9672131147540983,
+        "support": 60
+      },
+      "QUANTITY": {
+        "precision": 0.9393939393939394,
+        "recall": 0.9538461538461539,
+        "f1-score": 0.9465648854961831,
+        "support": 65
+      },
+      "UNIT": {
+        "precision": 0.9285714285714286,
+        "recall": 1.0,
+        "f1-score": 0.962962962962963,
+        "support": 65
+      },
+      "micro avg": {
+        "precision": 0.9251968503937008,
+        "recall": 0.9215686274509803,
+        "f1-score": 0.9233791748526522,
+        "support": 255
+      },
+      "macro avg": {
+        "precision": 0.9236445677977936,
+        "recall": 0.9227564102564103,
+        "f1-score": 0.9216645796462863,
+        "support": 255
+      },
+      "weighted avg": {
+        "precision": 0.923096169063911,
+        "recall": 0.9215686274509803,
+        "f1-score": 0.9207714711147607,
+        "support": 255
+      }
+    },
+    "label": "AI-written, messy Hinglish/ASR-style; NOT human-collected; likely optimistic"
+  },
+  "realHumanTestSet": {
+    "sentences": 15,
+    "tokens": 123,
+    "tokenWeightedF1": 0.9677,
+    "entityExactMatchF1": 0.9677,
+    "avgConfidence": 97.25,
+    "entityReport": {
+      "CROP": {
+        "precision": 0.9375,
+        "recall": 1.0,
+        "f1-score": 0.967741935483871,
+        "support": 15
+      },
+      "PRICE": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 15
+      },
+      "QUANTITY": {
+        "precision": 0.9375,
+        "recall": 1.0,
+        "f1-score": 0.967741935483871,
+        "support": 15
+      },
+      "UNIT": {
+        "precision": 0.8823529411764706,
+        "recall": 1.0,
+        "f1-score": 0.9375,
+        "support": 15
+      },
+      "micro avg": {
+        "precision": 0.9375,
+        "recall": 1.0,
+        "f1-score": 0.967741935483871,
+        "support": 60
+      },
+      "macro avg": {
+        "precision": 0.9393382352941176,
+        "recall": 1.0,
+        "f1-score": 0.9682459677419355,
+        "support": 60
+      },
+      "weighted avg": {
+        "precision": 0.9393382352941176,
+        "recall": 1.0,
+        "f1-score": 0.9682459677419355,
+        "support": 60
+      }
+    },
+    "label": "human-written eval"
+  },
+  "cv5Fold": {
+    "tokenF1Mean": 0.9997,
+    "tokenF1Std": 0.0003,
+    "entityF1Mean": 0.9988,
+    "entityF1Std": 0.001
+  },
+  "artifacts": {
+    "confusionMatrixPng": "C:\\Users\\gauta\\OneDrive\\Desktop\\report\\college projects\\aipd\\ai-service\\evaluation\\reports\\nlp_confusion_matrix.png"
+  }
+}

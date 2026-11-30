@@ -1,0 +1,500 @@
+{
+  "reportDate": "2026-11-30T01:42:34.561524",
+  "models": {
+    "computerVision": {
+      "name": "CropVision Ensemble",
+      "task": "Quality Grading (A/B/C) & Defect Analysis",
+      "dataSource": "augmented/synthetic-realistic, real-image validation pending",
+      "realImageAccuracy": "not evaluated",
+      "weights": [
+        0.4,
+        0.6
+      ],
+      "testAccuracy": 0.7407,
+      "macroF1": 0.7412,
+      "weightedF1": 0.7412,
+      "avgConfidence": 65.89,
+      "expectedCalibrationError": 0.0875,
+      "cv5Fold": {
+        "accuracyMean": 0.7833,
+        "accuracyStd": 0.0402,
+        "weightedF1Mean": 0.779,
+        "weightedF1Std": 0.0442
+      }
+    },
+    "nlp": {
+      "name": "AgriNLP Sequence Token Classifier (BIO NER)",
+      "task": "Spoken Transcript Entity Extraction",
+      "modelProvenance": {
+        "modelPath": "C:\\Users\\gauta\\OneDrive\\Desktop\\report\\college projects\\aipd\\ai-service\\app\\models\\nlp_ner_model.joblib",
+        "lastModifiedTimestamp": "2026-11-30T00:28:51.566331",
+        "sha256": "59d587c40ee1b357b31935a0d0ab688d5b6f39e10735b68e8f4cfec2ec380a85",
+        "trainingSetSize": 2200,
+        "trainingTokens": 22276,
+        "trainingStartTime": "2026-11-30T00:28:47.623471",
+        "trainingEndTime": "2026-11-30T00:28:51.371425"
+      },
+      "tokenF1": 0.9747,
+      "entityExactMatchF1": 0.9649,
+      "entityReport": {
+        "CROP": {
+          "precision": 0.783289817232376,
+          "recall": 1.0,
+          "f1-score": 0.8784773060029283,
+          "support": 300
+        },
+        "PRICE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 240
+        },
+        "QUANTITY": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 300
+        },
+        "UNIT": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 300
+        },
+        "micro avg": {
+          "precision": 0.9321340964840557,
+          "recall": 1.0,
+          "f1-score": 0.9648751586965721,
+          "support": 1140
+        },
+        "macro avg": {
+          "precision": 0.945822454308094,
+          "recall": 1.0,
+          "f1-score": 0.969619326500732,
+          "support": 1140
+        },
+        "weighted avg": {
+          "precision": 0.9429710045348357,
+          "recall": 1.0,
+          "f1-score": 0.9680203436849811,
+          "support": 1140
+        }
+      },
+      "avgConfidence": 94.86,
+      "hardTestSet": {
+        "sentences": 110,
+        "tokens": 863,
+        "tokenWeightedF1": 0.9668,
+        "entityExactMatchF1": 0.9667,
+        "avgConfidence": 96.02,
+        "entityReport": {
+          "CROP": {
+            "precision": 0.9016393442622951,
+            "recall": 1.0,
+            "f1-score": 0.9482758620689655,
+            "support": 110
+          },
+          "PRICE": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 91
+          },
+          "QUANTITY": {
+            "precision": 0.8661417322834646,
+            "recall": 1.0,
+            "f1-score": 0.9282700421940928,
+            "support": 110
+          },
+          "UNIT": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 110
+          },
+          "micro avg": {
+            "precision": 0.9355555555555556,
+            "recall": 1.0,
+            "f1-score": 0.9667049368541906,
+            "support": 421
+          },
+          "macro avg": {
+            "precision": 0.9419452691364398,
+            "recall": 1.0,
+            "f1-score": 0.9691364760657646,
+            "support": 421
+          },
+          "weighted avg": {
+            "precision": 0.9393252219003173,
+            "recall": 1.0,
+            "f1-score": 0.9677435854369036,
+            "support": 421
+          }
+        }
+      },
+      "realAiWrittenTestSet": {
+        "sentences": 65,
+        "tokens": 589,
+        "tokenWeightedF1": 0.9443,
+        "entityExactMatchF1": 0.9234,
+        "avgConfidence": 92.85,
+        "entityReport": {
+          "CROP": {
+            "precision": 0.875,
+            "recall": 0.7538461538461538,
+            "f1-score": 0.8099173553719008,
+            "support": 65
+          },
+          "PRICE": {
+            "precision": 0.9516129032258065,
+            "recall": 0.9833333333333333,
+            "f1-score": 0.9672131147540983,
+            "support": 60
+          },
+          "QUANTITY": {
+            "precision": 0.9393939393939394,
+            "recall": 0.9538461538461539,
+            "f1-score": 0.9465648854961831,
+            "support": 65
+          },
+          "UNIT": {
+            "precision": 0.9285714285714286,
+            "recall": 1.0,
+            "f1-score": 0.962962962962963,
+            "support": 65
+          },
+          "micro avg": {
+            "precision": 0.9251968503937008,
+            "recall": 0.9215686274509803,
+            "f1-score": 0.9233791748526522,
+            "support": 255
+          },
+          "macro avg": {
+            "precision": 0.9236445677977936,
+            "recall": 0.9227564102564103,
+            "f1-score": 0.9216645796462863,
+            "support": 255
+          },
+          "weighted avg": {
+            "precision": 0.923096169063911,
+            "recall": 0.9215686274509803,
+            "f1-score": 0.9207714711147607,
+            "support": 255
+          }
+        },
+        "label": "AI-written, messy Hinglish/ASR-style; NOT human-collected; likely optimistic"
+      },
+      "realHumanTestSet": {
+        "label": "human-written eval",
+        "status": "not evaluated",
+        "sentences": 0,
+        "note": "Requires >= 10 sentences in test_real_human.jsonl"
+      },
+      "cv5Fold": {
+        "tokenF1Mean": 0.9997,
+        "tokenF1Std": 0.0003,
+        "entityF1Mean": 0.9988,
+        "entityF1Std": 0.001
+      }
+    },
+    "pricePrediction": {
+      "name": "LGBMRegressor",
+      "task": "Localized Benchmark Price Forecasting (Temporal Split Headline: Train<=2024, Test>=2025)",
+      "r2Score": 0.961,
+      "mae": 1.87,
+      "rmse": 2.51,
+      "intervalCoverage": 63.2,
+      "cqrSelectedVariant": "recent_6m_2024",
+      "cqrSelection": {
+        "rule": "Pre-2025 backtest (train <= 2022, calibrate on 2023 window, validate on 2024); pick variant with validation coverage closest to nominal 80%.",
+        "validationWindow": "2024 (pre-2025)",
+        "validationResults": {
+          "full_12m_2023_cal": {
+            "calibrationSamples": 723,
+            "qHat": 0.555,
+            "perCropQHat": {
+              "Onions": 0.653,
+              "Potatoes": -0.257,
+              "Rice": 1.355,
+              "Tomatoes": 0.528,
+              "Wheat": 0.289
+            },
+            "empiricalCoveragePct": 65.3,
+            "meanIntervalWidth": 7.57,
+            "perCropCoveragePct": {
+              "Onions": 65.4,
+              "Potatoes": 77.4,
+              "Rice": 56.2,
+              "Tomatoes": 71.1,
+              "Wheat": 57.3
+            },
+            "flaggedCropsBelow70Pct": [
+              "Onions",
+              "Rice",
+              "Wheat"
+            ]
+          },
+          "recent_6m_2023_cal": {
+            "calibrationSamples": 375,
+            "qHat": 0.667,
+            "perCropQHat": {
+              "Onions": 1.042,
+              "Potatoes": 0.509,
+              "Rice": 1.145,
+              "Tomatoes": 0.357,
+              "Wheat": 0.403
+            },
+            "empiricalCoveragePct": 67.8,
+            "meanIntervalWidth": 7.89,
+            "perCropCoveragePct": {
+              "Onions": 75.2,
+              "Potatoes": 84.7,
+              "Rice": 54.9,
+              "Tomatoes": 66.2,
+              "Wheat": 60.3
+            },
+            "flaggedCropsBelow70Pct": [
+              "Rice",
+              "Tomatoes",
+              "Wheat"
+            ]
+          }
+        },
+        "selectedVariant": "recent_6m_2024",
+        "note": "Variant selected on pre-2025 validation data (2024), not test set."
+      },
+      "cqrCoverageLabel": "nominal 80%, observed 63.2%",
+      "cqrVariants": {
+        "full_2024": {
+          "calibrationSamples": 674,
+          "qHat": 0.544,
+          "perCropQHat": {
+            "Onions": 0.607,
+            "Potatoes": -0.024,
+            "Rice": 1.966,
+            "Tomatoes": 0.314,
+            "Wheat": 0.65
+          },
+          "empiricalCoveragePct": 60.9,
+          "meanIntervalWidth": 7.73,
+          "perCropCoveragePct": {
+            "Onions": 47.6,
+            "Potatoes": 66.7,
+            "Rice": 55.8,
+            "Tomatoes": 63.3,
+            "Wheat": 71.4
+          },
+          "flaggedCropsBelow70Pct": [
+            "Onions",
+            "Potatoes",
+            "Rice",
+            "Tomatoes"
+          ]
+        },
+        "recent_6m_2024": {
+          "calibrationSamples": 348,
+          "qHat": 0.803,
+          "perCropQHat": {
+            "Onions": 0.908,
+            "Potatoes": 0.398,
+            "Rice": 0.998,
+            "Tomatoes": 0.379,
+            "Wheat": 1.114
+          },
+          "empiricalCoveragePct": 63.2,
+          "meanIntervalWidth": 7.85,
+          "perCropCoveragePct": {
+            "Onions": 53.0,
+            "Potatoes": 76.2,
+            "Rice": 44.9,
+            "Tomatoes": 64.3,
+            "Wheat": 78.2
+          },
+          "flaggedCropsBelow70Pct": [
+            "Onions",
+            "Rice",
+            "Tomatoes"
+          ]
+        }
+      },
+      "comparisonNote": "LGBMRegressor, GradientBoostingRegressor, and XGBRegressor are comparable; differences under 0.005 R\u00b2 are within noise.",
+      "comparison": {
+        "Baseline_CropDistrictAvg": {
+          "r2": 0.7356,
+          "mae": 4.59,
+          "rmse": 6.53
+        },
+        "RandomForestRegressor": {
+          "r2": 0.9572,
+          "mae": 2.01,
+          "rmse": 2.63
+        },
+        "GradientBoostingRegressor": {
+          "r2": 0.959,
+          "mae": 1.92,
+          "rmse": 2.57
+        },
+        "XGBRegressor": {
+          "r2": 0.9586,
+          "mae": 1.93,
+          "rmse": 2.58
+        },
+        "LGBMRegressor": {
+          "r2": 0.961,
+          "mae": 1.87,
+          "rmse": 2.51
+        }
+      },
+      "randomSplitCvOptimistic": {
+        "label": "Random-split CV (optimistic, has crop/district/month overlap)",
+        "overlapPct": 88.6,
+        "r2Score": 0.9866,
+        "mae": 1.08,
+        "rmse": 1.43,
+        "cv5Fold": {
+          "r2Mean": 0.979,
+          "r2Std": 0.0022,
+          "maeMean": 1.32,
+          "maeStd": 0.04,
+          "rmseMean": 1.77,
+          "rmseStd": 0.06
+        }
+      }
+    }
+  },
+  "legacy": {
+    "computerVision": {
+      "name": "CropVision Ensemble",
+      "task": "Quality Grading (A/B/C) & Defect Analysis",
+      "dataSource": "saved_npz",
+      "weights": [
+        0.4,
+        0.6
+      ],
+      "testAccuracy": 0.7407,
+      "macroF1": 0.7412,
+      "weightedF1": 0.7412,
+      "avgConfidence": 65.89,
+      "expectedCalibrationError": 0.0875,
+      "cv5Fold": {
+        "accuracyMean": 0.7833,
+        "accuracyStd": 0.0402,
+        "weightedF1Mean": 0.779,
+        "weightedF1Std": 0.0442
+      }
+    },
+    "nlp": {
+      "name": "AgriNLP Sequence Token Classifier (BIO NER)",
+      "task": "Spoken Transcript Entity Extraction",
+      "tokenF1": 1.0,
+      "entityExactMatchF1": 1.0,
+      "avgConfidence": 99.61,
+      "hardTestSet": {
+        "sentences": 110,
+        "tokenWeightedF1": 0.9773,
+        "entityExactMatchF1": 0.9744,
+        "avgConfidence": 97.25,
+        "entityReport": {
+          "CROP": {
+            "precision": 0.990990990990991,
+            "recall": 1.0,
+            "f1-score": 0.9954751131221719,
+            "support": 110
+          },
+          "PRICE": {
+            "precision": 0.978494623655914,
+            "recall": 1.0,
+            "f1-score": 0.9891304347826088,
+            "support": 91
+          },
+          "QUANTITY": {
+            "precision": 0.864,
+            "recall": 0.9818181818181818,
+            "f1-score": 0.9191489361702128,
+            "support": 110
+          },
+          "UNIT": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 110
+          },
+          "micro avg": {
+            "precision": 0.9544419134396356,
+            "recall": 0.995249406175772,
+            "f1-score": 0.9744186046511627,
+            "support": 421
+          },
+          "macro avg": {
+            "precision": 0.9583714036617262,
+            "recall": 0.9954545454545455,
+            "f1-score": 0.9759386210187484,
+            "support": 421
+          },
+          "weighted avg": {
+            "precision": 0.9574632298377606,
+            "recall": 0.995249406175772,
+            "f1-score": 0.9753432660032773,
+            "support": 421
+          }
+        }
+      },
+      "cv5Fold": {
+        "tokenF1Mean": 0.9999,
+        "tokenF1Std": 0.0002,
+        "entityF1Mean": 0.9996,
+        "entityF1Std": 0.0007
+      }
+    },
+    "pricePrediction": {
+      "name": "LGBMRegressor",
+      "task": "Localized Benchmark Price Forecasting",
+      "r2Score": 0.9866,
+      "mae": 1.08,
+      "rmse": 1.43,
+      "mapePercent": 3.43,
+      "band8PctCoverage": 94.5,
+      "cv5Fold": {
+        "r2Mean": 0.979,
+        "r2Std": 0.0022,
+        "maeMean": 1.32,
+        "maeStd": 0.04,
+        "rmseMean": 1.77,
+        "rmseStd": 0.06
+      },
+      "comparison": {
+        "Baseline_CropDistrictAvg": {
+          "r2": 0.7356,
+          "mae": 4.59,
+          "rmse": 6.53
+        },
+        "RandomForestRegressor": {
+          "r2": 0.9572,
+          "mae": 2.01,
+          "rmse": 2.63
+        },
+        "GradientBoostingRegressor": {
+          "r2": 0.959,
+          "mae": 1.92,
+          "rmse": 2.57
+        },
+        "XGBRegressor": {
+          "r2": 0.9586,
+          "mae": 1.93,
+          "rmse": 2.58
+        },
+        "LGBMRegressor": {
+          "r2": 0.961,
+          "mae": 1.87,
+          "rmse": 2.51
+        }
+      },
+      "temporalSplit": {
+        "r2": 0.961,
+        "mae": 1.87,
+        "rmse": 2.51
+      },
+      "intervalCoverage": 63.2
+    }
+  }
+}

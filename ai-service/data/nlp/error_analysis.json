@@ -1,0 +1,97 @@
+{
+  "totalFalsePositiveCropTokens": 83,
+  "categories": {
+    "units_or_locations_tagged_as_crop": {
+      "count": 0,
+      "examples": []
+    },
+    "numbers_or_price_words_tagged_as_crop": {
+      "count": 0,
+      "examples": []
+    },
+    "verbs_adjectives_or_common_words_tagged_as_crop": {
+      "count": 83,
+      "examples": [
+        {
+          "sentence": "only paanch kilograms Tomatoes left in storage no fixed price",
+          "tokenIndex": 8,
+          "predictedSpan": "fixed",
+          "predictedLabel": "B-CROP",
+          "goldLabel": "O"
+        },
+        {
+          "sentence": "only 750 tonne pyaaz left in storage no fixed price",
+          "tokenIndex": 8,
+          "predictedSpan": "fixed",
+          "predictedLabel": "B-CROP",
+          "goldLabel": "O"
+        },
+        {
+          "sentence": "only 25 bags chawal left in storage no fixed price",
+          "tokenIndex": 8,
+          "predictedSpan": "fixed",
+          "predictedLabel": "B-CROP",
+          "goldLabel": "O"
+        },
+        {
+          "sentence": "only 500 bags Basmati Rice left in storage no fixed price",
+          "tokenIndex": 9,
+          "predictedSpan": "fixed",
+          "predictedLabel": "B-CROP",
+          "goldLabel": "O"
+        },
+        {
+          "sentence": "only ek hazaar quintals Chilli left in storage no fixed price",
+          "tokenIndex": 9,
+          "predictedSpan": "fixed",
+          "predictedLabel": "B-CROP",
+          "goldLabel": "O"
+        },
+        {
+          "sentence": "dispatching 200 tonne graded gehu expecting 18 rupees",
+          "tokenIndex": 3,
+          "predictedSpan": "graded",
+          "predictedLabel": "B-CROP",
+          "goldLabel": "O"
+        },
+        {
+          "sentence": "dispatching 350 kgs graded Baby Potatoes expecting 120 rupees",
+          "tokenIndex": 3,
+          "predictedSpan": "graded",
+          "predictedLabel": "B-CROP",
+          "goldLabel": "O"
+        },
+        {
+          "sentence": "khet se seedha Desi Wheat 200 tonne milega pachees rupaye kg",
+          "tokenIndex": 7,
+          "predictedSpan": "milega",
+          "predictedLabel": "B-CROP",
+          "goldLabel": "O"
+        },
+        {
+          "sentence": "only fifty bori Tomatoes left in storage no fixed price",
+          "tokenIndex": 8,
+          "predictedSpan": "fixed",
+          "predictedLabel": "B-CROP",
+          "goldLabel": "O"
+        },
+        {
+          "sentence": "dispatching 350 quintal graded lehsun expecting 2500 rupees",
+          "tokenIndex": 3,
+          "predictedSpan": "graded",
+          "predictedLabel": "B-CROP",
+          "goldLabel": "O"
+        }
+      ]
+    },
+    "partial_or_boundary_crop_spans": {
+      "count": 0,
+      "examples": []
+    }
+  },
+  "nextSteps": [
+    "Replace flat token LogisticRegression with a sequence-aware CRF (sklearn-crfsuite) so transition probabilities penalize O -> B-CROP on non-crop adjectives/nouns.",
+    "Add gazetteer/lexicon negative features (is_common_verb, is_adjective, is_location) rather than relying heavily on word.pos_ratio and prev/next word position.",
+    "Increase template diversity in training (more varied pre-crop adjectives and post-quantity phrases) so the model does not equate 'word after unit' with CROP."
+  ]
+}

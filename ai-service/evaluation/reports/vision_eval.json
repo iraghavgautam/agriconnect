@@ -1,0 +1,107 @@
+{
+  "dataSource": "augmented/synthetic-realistic, real-image validation pending",
+  "realImageAccuracy": "not evaluated",
+  "weights": [
+    0.4,
+    0.6
+  ],
+  "testSamples": 135,
+  "testAccuracy": 0.7407,
+  "macroPrecision": 0.7433,
+  "macroRecall": 0.7407,
+  "macroF1": 0.7412,
+  "weightedPrecision": 0.7433,
+  "weightedRecall": 0.7407,
+  "weightedF1": 0.7412,
+  "avgConfidence": 65.89,
+  "expectedCalibrationError": 0.0875,
+  "confidenceDistribution": {
+    "Grade A": {
+      "mean": 72.59,
+      "std": 17.87,
+      "min": 41.17,
+      "max": 97.31
+    },
+    "Grade B": {
+      "mean": 59.29,
+      "std": 12.63,
+      "min": 38.2,
+      "max": 88.22
+    },
+    "Grade C": {
+      "mean": 65.78,
+      "std": 14.95,
+      "min": 42.55,
+      "max": 95.08
+    }
+  },
+  "calibrationBins": [
+    {
+      "bin": "0.2-0.4",
+      "count": 1,
+      "avgConfidence": 0.382,
+      "empiricalAccuracy": 0.0
+    },
+    {
+      "bin": "0.4-0.6",
+      "count": 61,
+      "avgConfidence": 0.5111,
+      "empiricalAccuracy": 0.6066
+    },
+    {
+      "bin": "0.6-0.8",
+      "count": 39,
+      "avgConfidence": 0.702,
+      "empiricalAccuracy": 0.7436
+    },
+    {
+      "bin": "0.8-1.0",
+      "count": 34,
+      "avgConfidence": 0.8826,
+      "empiricalAccuracy": 1.0
+    }
+  ],
+  "perClassReport": {
+    "Grade A": {
+      "precision": 0.8695652173913043,
+      "recall": 0.8888888888888888,
+      "f1-score": 0.8791208791208791,
+      "support": 45.0
+    },
+    "Grade B": {
+      "precision": 0.6041666666666666,
+      "recall": 0.6444444444444445,
+      "f1-score": 0.6236559139784946,
+      "support": 45.0
+    },
+    "Grade C": {
+      "precision": 0.7560975609756098,
+      "recall": 0.6888888888888889,
+      "f1-score": 0.7209302325581395,
+      "support": 45.0
+    },
+    "accuracy": 0.7407407407407407,
+    "macro avg": {
+      "precision": 0.7432764816778602,
+      "recall": 0.7407407407407408,
+      "f1-score": 0.741235675219171,
+      "support": 135.0
+    },
+    "weighted avg": {
+      "precision": 0.7432764816778602,
+      "recall": 0.7407407407407407,
+      "f1-score": 0.7412356752191711,
+      "support": 135.0
+    }
+  },
+  "cv5Fold": {
+    "accuracyMean": 0.7833,
+    "accuracyStd": 0.0402,
+    "weightedF1Mean": 0.779,
+    "weightedF1Std": 0.0442
+  },
+  "artifacts": {
+    "confusionMatrixPng": "C:\\Users\\gauta\\OneDrive\\Desktop\\report\\college projects\\aipd\\ai-service\\evaluation\\reports\\vision_confusion_matrix.png",
+    "confusionMatrixJson": "C:\\Users\\gauta\\OneDrive\\Desktop\\report\\college projects\\aipd\\ai-service\\evaluation\\reports\\vision_confusion_matrix.json"
+  }
+}

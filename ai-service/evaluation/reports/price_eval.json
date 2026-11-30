@@ -1,0 +1,246 @@
+{
+  "modelName": "LGBMRegressor",
+  "testSamples": 1000,
+  "r2Score": 0.9866,
+  "mae": 1.08,
+  "rmse": 1.43,
+  "mapePercent": 3.43,
+  "band8PctCoverage": 94.5,
+  "intervalCoverage": 63.2,
+  "cqrSelectedVariant": "recent_6m_2024",
+  "cqrSelection": {
+    "rule": "Pre-2025 backtest (train <= 2022, calibrate on 2023 window, validate on 2024); pick variant with validation coverage closest to nominal 80%.",
+    "validationWindow": "2024 (pre-2025)",
+    "validationResults": {
+      "full_12m_2023_cal": {
+        "calibrationSamples": 723,
+        "qHat": 0.555,
+        "perCropQHat": {
+          "Onions": 0.653,
+          "Potatoes": -0.257,
+          "Rice": 1.355,
+          "Tomatoes": 0.528,
+          "Wheat": 0.289
+        },
+        "empiricalCoveragePct": 65.3,
+        "meanIntervalWidth": 7.57,
+        "perCropCoveragePct": {
+          "Onions": 65.4,
+          "Potatoes": 77.4,
+          "Rice": 56.2,
+          "Tomatoes": 71.1,
+          "Wheat": 57.3
+        },
+        "flaggedCropsBelow70Pct": [
+          "Onions",
+          "Rice",
+          "Wheat"
+        ]
+      },
+      "recent_6m_2023_cal": {
+        "calibrationSamples": 375,
+        "qHat": 0.667,
+        "perCropQHat": {
+          "Onions": 1.042,
+          "Potatoes": 0.509,
+          "Rice": 1.145,
+          "Tomatoes": 0.357,
+          "Wheat": 0.403
+        },
+        "empiricalCoveragePct": 67.8,
+        "meanIntervalWidth": 7.89,
+        "perCropCoveragePct": {
+          "Onions": 75.2,
+          "Potatoes": 84.7,
+          "Rice": 54.9,
+          "Tomatoes": 66.2,
+          "Wheat": 60.3
+        },
+        "flaggedCropsBelow70Pct": [
+          "Rice",
+          "Tomatoes",
+          "Wheat"
+        ]
+      }
+    },
+    "selectedVariant": "recent_6m_2024",
+    "note": "Variant selected on pre-2025 validation data (2024), not test set."
+  },
+  "cqrVariants": {
+    "full_2024": {
+      "calibrationSamples": 674,
+      "qHat": 0.544,
+      "perCropQHat": {
+        "Onions": 0.607,
+        "Potatoes": -0.024,
+        "Rice": 1.966,
+        "Tomatoes": 0.314,
+        "Wheat": 0.65
+      },
+      "empiricalCoveragePct": 60.9,
+      "meanIntervalWidth": 7.73,
+      "perCropCoveragePct": {
+        "Onions": 47.6,
+        "Potatoes": 66.7,
+        "Rice": 55.8,
+        "Tomatoes": 63.3,
+        "Wheat": 71.4
+      },
+      "flaggedCropsBelow70Pct": [
+        "Onions",
+        "Potatoes",
+        "Rice",
+        "Tomatoes"
+      ]
+    },
+    "recent_6m_2024": {
+      "calibrationSamples": 348,
+      "qHat": 0.803,
+      "perCropQHat": {
+        "Onions": 0.908,
+        "Potatoes": 0.398,
+        "Rice": 0.998,
+        "Tomatoes": 0.379,
+        "Wheat": 1.114
+      },
+      "empiricalCoveragePct": 63.2,
+      "meanIntervalWidth": 7.85,
+      "perCropCoveragePct": {
+        "Onions": 53.0,
+        "Potatoes": 76.2,
+        "Rice": 44.9,
+        "Tomatoes": 64.3,
+        "Wheat": 78.2
+      },
+      "flaggedCropsBelow70Pct": [
+        "Onions",
+        "Rice",
+        "Tomatoes"
+      ]
+    }
+  },
+  "cqrCoverageLabel": "nominal 80%, observed 63.2%",
+  "temporalSplit": {
+    "r2": 0.961,
+    "mae": 1.87,
+    "rmse": 2.51
+  },
+  "modelComparison": {
+    "Baseline_CropDistrictAvg": {
+      "r2": 0.7356,
+      "mae": 4.59,
+      "rmse": 6.53
+    },
+    "RandomForestRegressor": {
+      "r2": 0.9572,
+      "mae": 2.01,
+      "rmse": 2.63
+    },
+    "GradientBoostingRegressor": {
+      "r2": 0.959,
+      "mae": 1.92,
+      "rmse": 2.57
+    },
+    "XGBRegressor": {
+      "r2": 0.9586,
+      "mae": 1.93,
+      "rmse": 2.58
+    },
+    "LGBMRegressor": {
+      "r2": 0.961,
+      "mae": 1.87,
+      "rmse": 2.51
+    }
+  },
+  "randomSplitLeakagePct": 88.6,
+  "breakdownByCrop": {
+    "Onions": {
+      "count": 213,
+      "mae": 1.06,
+      "rmse": 1.33,
+      "mape": 3.62
+    },
+    "Potatoes": {
+      "count": 200,
+      "mae": 0.7,
+      "rmse": 0.93,
+      "mape": 3.45
+    },
+    "Rice": {
+      "count": 198,
+      "mae": 1.63,
+      "rmse": 2.06,
+      "mape": 3.23
+    },
+    "Tomatoes": {
+      "count": 196,
+      "mae": 1.18,
+      "rmse": 1.49,
+      "mape": 3.39
+    },
+    "Wheat": {
+      "count": 193,
+      "mae": 0.86,
+      "rmse": 1.08,
+      "mape": 3.46
+    }
+  },
+  "breakdownByDistrict": {
+    "Indore": {
+      "count": 266,
+      "mae": 1.09,
+      "rmse": 1.41,
+      "mape": 3.47
+    },
+    "Karnal": {
+      "count": 249,
+      "mae": 1.0,
+      "rmse": 1.33,
+      "mape": 3.48
+    },
+    "Nashik": {
+      "count": 231,
+      "mae": 0.98,
+      "rmse": 1.27,
+      "mape": 3.4
+    },
+    "Shimla": {
+      "count": 254,
+      "mae": 1.26,
+      "rmse": 1.67,
+      "mape": 3.38
+    }
+  },
+  "breakdownBySeason": {
+    "Kharif": {
+      "count": 421,
+      "mae": 1.22,
+      "rmse": 1.59,
+      "mape": 3.57
+    },
+    "Rabi": {
+      "count": 423,
+      "mae": 0.98,
+      "rmse": 1.29,
+      "mape": 3.39
+    },
+    "Zaid": {
+      "count": 156,
+      "mae": 1.0,
+      "rmse": 1.35,
+      "mape": 3.18
+    }
+  },
+  "cv5Fold": {
+    "r2Mean": 0.979,
+    "r2Std": 0.0022,
+    "maeMean": 1.32,
+    "maeStd": 0.04,
+    "rmseMean": 1.77,
+    "rmseStd": 0.06
+  },
+  "artifacts": {
+    "scatterPng": "C:\\Users\\gauta\\OneDrive\\Desktop\\report\\college projects\\aipd\\ai-service\\evaluation\\reports\\price_actual_vs_predicted.png",
+    "residualPng": "C:\\Users\\gauta\\OneDrive\\Desktop\\report\\college projects\\aipd\\ai-service\\evaluation\\reports\\price_residuals.png"
+  }
+}
